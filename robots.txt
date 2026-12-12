@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://syedirtiza-cf.github.io/verasach-site/sitemap.xml
